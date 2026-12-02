@@ -1,0 +1,10 @@
+{% extends "index.html" %}
+
+{% block kalenderwoche_status %}{% endblock %}
+
+{% block meldung %}
+<div class="alert alert-success d-flex align-items-center gap-2" role="status">
+  <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+  <span>Für diese Woche gab es noch keinen Bericht. Ein neuer Eintrag wurde angelegt.</span>
+</div>
+{% endblock %}
