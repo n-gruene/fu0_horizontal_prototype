@@ -1,0 +1,12 @@
+kann-liste
+
+x responsiv mobil/desktop anhand bootstrapklassen
+x formulare grob
+x feinzustände wie :checked, :disable, :hover
+x interaktionsprinzipien (BRASSEE)
+x zustände abbilden aus wireframe
+x desktopplatz hat mehrwert (dauerhafte sidebar, alle tage, detailansicht, buttons direkt alle)
+x technik begründen? i guess
+x ki kritisch prüfen
+x devtools nutzen (ff) für troubleshooting, pseudoklassen, ...
+x statustexte, icons, farben, aria elemente

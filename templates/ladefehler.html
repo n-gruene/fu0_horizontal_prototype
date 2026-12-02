@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h5">KW 43 <small class="text-muted d-none d-sm-inline">[19.10.2026 bis 25.10.2026]</small></h1>
+
+<div class="alert alert-danger d-flex align-items-center gap-2" role="alert">
+  <i class="bi bi-x-circle-fill" aria-hidden="true"></i>
+  <span>Laden fehlgeschlagen. Wochenbericht konnte nicht abgerufen werden.</span>
+</div>
+
+<a href="{{ url_for('index') }}" class="btn btn-secondary align-self-start"><i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Erneut versuchen</a>
+{% endblock %}
